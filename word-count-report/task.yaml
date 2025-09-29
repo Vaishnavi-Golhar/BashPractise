@@ -1,0 +1,10 @@
+instruction: |
+  Analyze the text file located at /app/data/input.txt and count the occurrences of each word.
+  Create a report with the 5 words that appear most often, sorted from highest to lowest frequency, and save it to /app/report.txt.
+  If there are fewer than 5 words in the file, include all of them in the report. List one word per line.
+author_email: vaishnavigolhar05@gmail.com
+difficulty: easy
+tags: [bash, linux, text-processing, wordcount]
+max_agent_timeout_sec: 120
+max_test_timeout_sec: 30
+workdir: /app
